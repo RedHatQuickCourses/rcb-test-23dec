@@ -1,0 +1,3 @@
+* xref:understanding-red-hat-openstack-platform-fundamentals.adoc[]
+** xref:introduction-to-openstack-and-its-ecosystem.adoc[]
+** xref:what-is-red-hat-openstack-platform-rhosp.adoc[]

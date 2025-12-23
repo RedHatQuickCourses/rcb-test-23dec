@@ -1,0 +1,34 @@
+#  Logging in and Navigating the Horizon Dashboard
+
+== Logging in and Navigating the Horizon Dashboard
+
+In this section, we will guide you through the process of logging into the Red Hat OpenStack Platform (RHOSP) Horizon Dashboard and familiarizing yourself with its interface. The Horizon Dashboard serves as the graphical user interface (GUI) for managing your OpenStack services and resources.
+
+### 1. Accessing the Horizon Dashboard
+
+To access the Horizon Dashboard, follow these steps:
+
+1. Open a web browser and navigate to the public IP address or hostname of your RHOSP undercloud or overcloud node, followed by `/horizon`. For example: `http://<your_node_ip>/horizon`.
+2. You will be redirected to the OpenStack Dashboard login page.
+3. Enter your username and password. If you don't have credentials, contact your OpenStack administrator to obtain them.
+
+### 2. Navigating the Horizon Dashboard
+
+Once you have successfully logged in, you will be greeted with the Horizon Dashboard dashboard, which provides an overview of your OpenStack environment. Here, you can find various sections and widgets that display information about your resources, such as:
+
+- **Projects**: Lists the projects (or tenants) you have access to, along with their respective usage statistics.
+- **Images**: Displays the available images (virtual machine templates) that you can use to launch new instances.
+- **Flavors**: Shows the different instance types (flavors) available for launching virtual machines, each with varying compute, memory, and storage resources.
+- **Volumes**: Provides an overview of the available block storage volumes and their usage.
+- **Networks**: Lists the networks you have access to, along with their subnets and routers.
+
+#### 2.1. Dashboard Navigation
+
+The Horizon Dashboard features a left-hand navigation menu that allows you to access various OpenStack services and resources. Here are some key sections you will encounter:
+
+- **Project**: Access project-specific resources, such as instances, images, volumes, and networks.
+- **Admin**: Manage administrative tasks, including users, projects, flavors, and images.
+- **System**: Oversee system-wide settings, such as projects, users, and flavors.
+- **Settings**: Customize your dashboard preferences, such as profile information and notifications.
+
+#### 2.2. Hands-on Activity: Ex

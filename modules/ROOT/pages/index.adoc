@@ -1,0 +1,28 @@
+=  Red Hat OpenStack Platform Basics
+:navtitle: Home
+
+== Introduction
+
+Course Title:  Red Hat OpenStack Platform Basics
+
+Description:
+Course description FIXME
+
+Duration: FIXME hours
+
+== Topics covered in this course
+
+
+*  Understanding Red Hat OpenStack Platform Fundamentals
+
+*  Hands-on Lab: First Steps with RHOSP
+
+
+
+== Prerequisites
+
+This course assumes that you have the following prior experience:
+
+* Course or experience...
+* Course or experience...
+* Course or experience...

@@ -1,0 +1,9 @@
+#  Hands-on Lab: First Steps with RHOSP
+
+**Hands-on Lab: First Steps with RHOSP**
+
+This lab provides a practical introduction to Red Hat OpenStack Platform (RHOSP). It begins with logging into the Horizon Dashboard, the web-based user interface for RHOSP. Users will learn to navigate the dashboard, understand its layout, and access key features. The lab then progresses to launching a basic virtual machine instance, a fundamental task in OpenStack. This hands-on experience will help users grasp the practical application of RHOSP in creating and managing virtual resources.
+
+* Logging in and navigating the Horizon Dashboard
+* Understanding the dashboard layout and key features
+* Launching a basic virtual machine instance

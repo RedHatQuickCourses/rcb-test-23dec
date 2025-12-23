@@ -1,0 +1,47 @@
+#  Launching a Basic Virtual Machine Instance
+
+== Launching a Basic Virtual Machine Instance
+
+In this section, we will guide you through the process of launching a basic virtual machine (VM) instance using Red Hat OpenStack Platform (RHOSP). This hands-on activity will help you understand the fundamental steps involved in creating and managing virtual resources within the RHOSP environment.
+
+### Prerequisites
+
+Before proceeding with this lab, ensure you have:
+
+1. Access to a Red Hat OpenStack Platform environment.
+2. Basic understanding of the Horizon Dashboard.
+3. Familiarity with virtual machine concepts.
+
+### Step-by-Step Guide
+
+#### 1. Logging in to the Horizon Dashboard
+
+First, open your web browser and navigate to the Horizon Dashboard URL provided by your RHOSP administrator. Enter your credentials to log in.
+
+#### 2. Accessing the Project Overview
+
+Upon successful login, you will be directed to the Dashboard homepage. Here, you will see a list of projects (if you are part of multiple projects, select the one you want to work with). Click on your project name to access the project overview.
+
+#### 3. Launching a Virtual Machine Instance
+
+From the project overview, navigate to the "Compute" section and click on "Instances." Then, click on the "Launch Instance" button.
+
+#### 4. Configuring the Virtual Machine Instance
+
+You will be directed to the "Launch Instance" wizard. Here, you need to configure the following details:
+
+- **Instance Details:**
+  - Provide a name for your instance (e.g., "BasicVM").
+  - Select the flavor, which determines the VM's CPU, memory, and storage resources. Choose a flavor that suits your requirements.
+  - Select or create a key pair for secure SSH access to your instance.
+
+- **Network:**
+  - Choose a private network for your instance to ensure secure communication within the OpenStack environment.
+  - Optionally, configure a public network for external access if needed.
+
+- **Boot Source:**
+  - Select the image you want to use for your instance. This could be a pre-existing image or an image you upload.
+
+#### 5. Launching the Instance
+
+After configuring the necessary details, review your settings and click on the "Launch" button. You will be prompted to confirm the action. Click "Launch" again to initiate the instance creation process

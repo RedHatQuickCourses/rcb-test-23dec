@@ -1,0 +1,16 @@
+site:
+  title:  Red Hat OpenStack Platform Basics
+  start_page: rcb-test-23dec::index.adoc
+
+content:
+  sources:
+  - url: ./
+
+asciidoc:
+  attributes:
+    page-pagination: true
+
+ui:
+  bundle:
+    url: ./ui-bundle/ui-bundle.zip
+  supplemental_files: ./supplemental-ui

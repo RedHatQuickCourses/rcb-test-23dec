@@ -1,0 +1,3 @@
+* xref:hands-on-lab-first-steps-with-rhosp.adoc[]
+** xref:logging-in-and-navigating-the-horizon-dashboard.adoc[]
+** xref:launching-a-basic-virtual-machine-instance.adoc[]

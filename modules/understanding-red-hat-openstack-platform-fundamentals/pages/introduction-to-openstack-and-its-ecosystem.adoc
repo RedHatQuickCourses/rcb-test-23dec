@@ -1,0 +1,36 @@
+#  Introduction to OpenStack and its Ecosystem
+
+```
+= Introduction to OpenStack and its Ecosystem
+
+OpenStack is an open-source cloud computing platform that controls large pools of compute, storage, and networking resources throughout a datacenter. It serves as the foundation for private, public, and hybrid cloud environments. OpenStack is managed through a centralized web-based dashboard called Horizon, and it provides APIs for interacting with the OpenStack services.
+
+== OpenStack Architecture
+
+OpenStack's modular architecture consists of several interrelated projects, each addressing a specific cloud component. The primary services include:
+
+- **Nova**: Handles compute resources, managing the lifecycle of virtual machines (VMs) and bare metal.
+- **Neutron**: Provides networking capabilities, including routing, switching, firewalls, and load balancing.
+- **Cinder**: Manages persistent block storage for virtual machines.
+- **Glance**: Serves as an image service, providing discovery, registration, and delivery services for disk images.
+- **Keystone**: Provides identity, token, catalog, and policy services for OpenStack.
+- **Horizon**: The dashboard that provides a user-friendly interface to interact with OpenStack services.
+
+== OpenStack Ecosystem
+
+The OpenStack ecosystem extends beyond the core projects, encompassing a wide range of tools and projects that enhance its functionality. Some notable components include:
+
+- **Heat**: An orchestration service for automating the deployment and scaling of applications.
+- **Ceilometer**: A telemetry service for collecting and storing metrics and events from OpenStack services.
+- **Swift**: An object storage service for storing unstructured data.
+- **Manila**: A shared file system service for managing shared file systems.
+- **Trove**: A database service for managing relational and non-relational databases.
+- **Sahara**: An elastic map-reduce service for big data processing.
+
+== Red Hat OpenStack Platform (RHOSP)
+
+Red Hat OpenStack Platform (RHOSP) is Red Hat's commercial distribution of OpenStack, providing a stable, secure, and certified platform for building and managing private, public, and hybrid clouds. RHOSP includes all the core OpenStack services, along with additional components and tools to simplify deployment, management, and lifecycle operations.
+
+== Hands-on Lab: Exploring the RHOSP Dashboard (Horizon)
+
+In this hands-on lab,

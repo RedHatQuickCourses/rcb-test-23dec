@@ -1,0 +1,23 @@
+#  What is Red Hat OpenStack Platform (RHOSP)?
+
+== What is Red Hat OpenStack Platform (RHOSP)?
+
+Red Hat OpenStack Platform (RHOSP) is a commercially supported distribution of the OpenStack cloud computing platform, tailored by Red Hat for enterprise use. It is designed to manage large pools of server, storage, and networking resources throughout a datacenter, providing a robust foundation for building a private, public, or hybrid cloud environment.
+
+RHOSP integrates various components of the OpenStack project to provide a comprehensive solution for cloud infrastructure. These components include:
+
+- **Compute (Nova):** This is the core component responsible for managing and provisioning virtual machines (VMs). It supports multiple hypervisors, including KVM, VMware, and Hyper-V, providing flexibility in choosing the right infrastructure for your needs.
+
+- **Storage (Cinder, Swift, Manila):** RHOSP offers multiple storage options to cater to diverse use cases. Cinder provides block storage for VMs, Swift offers object storage for large-scale data archiving, and Manila delivers shared file system services for multi-tenant environments.
+
+- **Networking (Neutron):** Neutron is the networking component that enables the creation, management, and deletion of network resources, such as networks, subnets, routers, and load balancers. It supports various plug-ins for different networking technologies, including Open vSwitch, VLAN, VXLAN, and more.
+
+- **Image Service (Glance):** Glance is responsible for discovering, registering, and retrieving virtual machine images. It supports various image formats and storage backends, allowing users to manage their VM images efficiently.
+
+- **Dashboard (Horizon):** Horizon is the user-friendly web-based interface for managing and monitoring OpenStack services. It provides a unified view of the cloud infrastructure, simplifying the management experience for administrators and users alike.
+
+- **Identity (Keystone):** Keystone is the authentication and authorization service for OpenStack. It provides a central directory of users mapped to the OpenStack services, enabling secure access control and single sign-on capabilities.
+
+- **Orchestration (Heat):** Heat is the orchestration service that allows users to manage and provision their cloud applications using templates. It supports both inline templates and pre-defined templates, enabling automation and simplifying the deployment of complex cloud applications.
+
+Red Hat OpenStack Platform (RHOSP) not only includes

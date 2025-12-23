@@ -1,0 +1,12 @@
+name: rcb-test-23dec
+title:  Red Hat OpenStack Platform Basics
+version: 1.0.0
+nav:
+- modules/ROOT/nav.adoc
+- modules/LABENV/nav.adoc
+
+- modules/understanding-red-hat-openstack-platform-fundamentals/nav.adoc
+
+- modules/hands-on-lab-first-steps-with-rhosp/nav.adoc
+
+- modules/appendix/nav.adoc

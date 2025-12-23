@@ -1,0 +1,13 @@
+#  Understanding Red Hat OpenStack Platform Fundamentals
+
+**Understanding Red Hat OpenStack Platform Fundamentals**
+
+* **Introduction to OpenStack and its Ecosystem**
+  - OpenStack is a free and open-source cloud computing platform.
+  - It is used to manage and operate data centers, providing infrastructure as a service (IaaS).
+  - The OpenStack ecosystem includes various projects that work together to provide a cloud infrastructure.
+
+* **What is Red Hat OpenStack Platform (RHOSP)?**
+  - RHOSP is Red Hat's distribution of OpenStack, designed for large-scale deployments.
+  - It includes a series of interrelated components that control computing, networking, and storage resources in a data center.
+  - RHOSP is built to meet the needs of service providers and enterprises, offering a robust, stable, and secure platform for cloud deployments.
